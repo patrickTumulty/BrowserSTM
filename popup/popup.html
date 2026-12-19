@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>BrowserSTM</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">Browser<b>STM</b></div>
+    <button id="tagBtn" class="primary" disabled>Tag this page</button>
+    <button id="settingsBtn" class="icon" title="Settings" aria-label="Settings">⚙</button>
+  </header>
+
+  <section id="settings" hidden>
+    <label>Forget pages after <input id="expiryDays" type="number" min="1" max="365" /> days without a visit</label>
+    <label><input id="autoSuggest" type="checkbox" /> Suggest pages I keep coming back to</label>
+    <label class="indent">…after <input id="suggestThreshold" type="number" min="2" max="50" /> visits within
+      <input id="suggestWindowDays" type="number" min="1" max="30" /> days</label>
+  </section>
+
+  <input id="filter" type="search" placeholder="Filter…  (↑↓ to move, Enter to open)" autocomplete="off" />
+
+  <ul id="list"></ul>
+  <p id="empty" hidden>Nothing here yet. Tag a page with the button above or <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>T</kbd>.</p>
+
+  <section id="suggestBox" hidden>
+    <h2>You keep visiting</h2>
+    <ul id="suggestions"></ul>
+  </section>
+
+  <footer>
+    <span id="count"></span>
+    <button id="clearBtn" class="link danger">Clear list</button>
+  </footer>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

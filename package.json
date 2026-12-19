@@ -1,0 +1,10 @@
+{
+  "name": "browserstm",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Short-term memory for your browser (Chrome extension)",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  }
+}
